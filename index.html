@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <title>Flores amarillas para ti</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <div class="bg-blur blur-1"></div>
+  <div class="bg-blur blur-2"></div>
+
+  <div class="floating-hearts" id="floatingHearts"></div>
+  <div class="floating-petals" id="floatingPetals"></div>
+
+  <main class="page">
+    <section class="card">
+      <div class="badge">Un detalle hecho con cariño</div>
+
+      <div class="hero-text">
+        <h1 class="title">
+          Flores amarillas
+          <span>para una chica muy especial</span>
+        </h1>
+        <p class="intro">
+          Quise hacerte este pequeño detalle para recordarte lo bonita que es tu
+          presencia en mi vida. Hay personas que llegan y hacen que todo se vea
+          más cálido, más tranquilo y más bonito... y tú eres una de ellas.
+        </p>
+      </div>
+      <section class="flower-scene">
+          <div class="glass-light"></div>
+          <img src="img/lirios.png" alt="Ramo de flores amarillas" class="real-bouquet">
+      </section>
+      <p class="since-text"><strong>Mi cariño por ti comenzó hace...</strong></p>
+
+      <div class="countdown">
+        <div class="time-box">
+          <strong id="days">0</strong>
+          <span>días</span>
+        </div>
+        <div class="time-box">
+          <strong id="hours">0</strong>
+          <span>horas</span>
+        </div>
+        <div class="time-box">
+          <strong id="minutes">0</strong>
+          <span>minutos</span>
+        </div>
+        <div class="time-box">
+          <strong id="seconds">0</strong>
+          <span>segundos</span>
+        </div>
+      </div>
+
+      <div class="message-box">
+        Si pudiera elegir una manera linda de recordarte lo especial que eres,
+        elegiría estas flores amarillas, porque tienen la calidez que me haces
+        sentir.
+      </div>
+
+      <button class="btn" id="revealBtn">Toca aquí 💛</button>
+
+      <div class="secret-note" id="secretNote">
+        No sé si este detalle alcance para expresar todo lo bonito que pienso de
+        ti, pero sí sé que quise hacer algo especial solo para sacarte una
+        sonrisa.
+        <div class="signature">Con cariño, alguien que te aprecia mucho.</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+<div id="lockScreen" class="lock-screen">
+  <div class="lock-box">
+    <h2>Nuestra fecha💛</h2>
+    <p>El dia en el que te declaraste tus sentimientos</p>
+
+    <input
+      type="password"
+      id="secretCode"
+      class="lock-input"
+      maxlength="2"
+      placeholder="__"
+      inputmode="numeric"
+    />
+
+    <button id="unlockBtn" class="unlock-btn">Entrar</button>
+    <p id="errorMsg" class="error-msg"></p>
+  </div>
+</div>
+</html>
